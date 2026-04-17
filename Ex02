@@ -1,0 +1,4 @@
+irstName = input('Write your first name: ')
+lastName = input('Write your last name: ')
+firstLetter = firstName[0], lastName[0]
+print(f'your full name is {firstName} {lastName}\n{firstLetter}')
