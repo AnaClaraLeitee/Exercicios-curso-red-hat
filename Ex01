@@ -1,0 +1,2 @@
+string = input('Escreva uma string: ')
+print(string,"\n o número de caracteres dessa string é: ", len(string))
